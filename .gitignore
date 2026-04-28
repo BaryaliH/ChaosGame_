@@ -1,0 +1,14 @@
+# Ignore build files
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+
+# Ignore SFML DLLs
+*.dll
+
+# Ignore Visual Studio files
+.vs/
+*.vcxproj.user
